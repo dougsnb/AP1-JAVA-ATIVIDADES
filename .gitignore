@@ -1,0 +1,17 @@
+# Arquivos de classes Java (arquivos compilados)
+*.class
+
+# Diretórios temporários do Java Virtual Machine
+/bin/
+/out/
+.vscode/
+
+# Arquivos de IDEs comuns (se estiver usando)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Arquivos de log e temporários
+*.log
+*~
