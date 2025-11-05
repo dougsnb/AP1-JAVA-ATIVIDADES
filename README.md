@@ -14,5 +14,5 @@ Este repositório contém as soluções para a Atividade Prática 1 (AP1) em Jav
 
 ## Como Executar
 - Certifique-se de ter o JDK instalado.
-- Clone o repositório: `git clone <URL_DO_REPO>`.
+- Clone o repositório: `git clone https://github.com/dougsnb/AP1-JAVA-ATIVIDADES/tree/master`.
 - ExecutE.
